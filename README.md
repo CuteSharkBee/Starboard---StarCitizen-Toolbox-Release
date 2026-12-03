@@ -1,6 +1,6 @@
 [中文](README.md) | [English](README_EN.md)
 
-# 星舷 Starboard · QQ 群：2152083287 · 官网已上线：starboard.kawaiisaki.com（含 Cloudflare 镜像分流下载）。
+# 星舷 Starboard · QQ 群：2152083287 ·
 
 Starboard（右舷）：在传统航海与太空航行中，面向船头时的右侧被称为 Starboard，词源来自古英语 stēorbord。在航行灯规范里，右舷灯为绿色，象征通畅与安全航道；  
 中文「星舷」则取「星海之舷」之意；  
