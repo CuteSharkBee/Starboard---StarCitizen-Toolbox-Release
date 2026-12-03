@@ -1,11 +1,11 @@
 [中文](README.md) | [English](README_EN.md)
 
-# Starboard (星舷) · Community QQ Group: 2152083287
+# Starboard (星舷) · 
 
 **Starboard**: In maritime and spacefaring tradition, the right-hand side of a vessel when facing forward is called *Starboard* (from Old English *stēorbord*). Under navigation light conventions, the starboard light is green—symbolizing clear passage and safe waters.  
 May your flights be smooth and your quantum jumps safe. See you in the 'verse!
 
-An all-in-one desktop companion terminal for *Star Citizen*. Current version: **Ver. 261203.1.7 BETA**.
+An all-in-one desktop companion terminal for *Star Citizen*. Current version: **Ver. 261203.1.8 BETA**.
 
 Starboard can sit on a second monitor or float as a translucent always-on-top overlay directly over the game. It reads your local `Game.log` in strict read-only mode and brings live location intel, multi-channel isolation, trade route navigation, an onboard MFD browser, mining RS signal decoding, ship/component/weapon catalogs, contracts & reputation, blueprint tracking, pilot profile, and flight journals into one clean interface.
 
