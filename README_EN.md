@@ -1,52 +1,94 @@
-[中文](README.md) | [English](README_EN.md)
+<div align="center">
 
-# Starboard (星舷) · 
+[简体中文](README.md) · **English**
 
-**Starboard**: In maritime and spacefaring tradition, the right-hand side of a vessel when facing forward is called *Starboard* (from Old English *stēorbord*). Under navigation light conventions, the starboard light is green—symbolizing clear passage and safe waters.  
-May your flights be smooth and your quantum jumps safe. See you in the 'verse!
+# Starboard (星舷)
 
-An all-in-one desktop companion terminal for *Star Citizen*. Current version: **Ver. 261203.1.8 BETA**.
+**All-in-One Desktop Companion Terminal & In-Game Overlay for *Star Citizen***
 
-Starboard can sit on a second monitor or float as a translucent always-on-top overlay directly over the game. It reads your local `Game.log` in strict read-only mode and brings live location intel, multi-channel isolation, trade route navigation, an onboard MFD browser, mining RS signal decoding, ship/component/weapon catalogs, contracts & reputation, blueprint tracking, pilot profile, and flight journals into one clean interface.
+[![Version](https://img.shields.io/badge/Version-261205.2.0%20BETA-4cc2ff?style=flat-square)](https://github.com/CuteSharkBee/Starboard---StarCitizen-Toolbox-Release/releases/latest)
+[![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20x64-0284c7?style=flat-square)](#installation--lossless-upgrade)
+[![Safety](https://img.shields.io/badge/Game.log-Strict%20Read--Only-3dd68c?style=flat-square)](#security--privacy)
+[![QQ Group](https://img.shields.io/badge/QQ%20Group-2152083287-8b7dff?style=flat-square)](#feedback--community)
 
-> Download Installer: [Latest GitHub Release](https://github.com/CuteSharkBee/Starboard---StarCitizen-Toolbox-Release/releases/latest)
+[Official Website & Mirror](https://starboard.kawaiisaki.com) · [Latest GitHub Release](https://github.com/CuteSharkBee/Starboard---StarCitizen-Toolbox-Release/releases/latest) · [Report an Issue](https://github.com/CuteSharkBee/Starboard---StarCitizen-Toolbox-Release/issues)
+
+</div>
+
+> **Starboard**: In maritime and spacefaring tradition, the right-hand side of a vessel when facing forward is called *Starboard* (from Old English *stēorbord*). Under navigation light conventions, the starboard light is green, symbolizing clear passage and safe waters. May your flights be smooth and your quantum jumps safe. See you in the 'verse!
+
+**Starboard** (**Ver. 261205.2.0 BETA**) can run on a second monitor or float as a translucent, always-on-top overlay directly over your game. It reads your local `Game.log` in strict read-only mode and combines live location intel, multi-channel isolation, a Ship Loadout Workbench, Blueprint Fabricator Simulator, Mining Laser Solver, multi-stop/loop trade routing, contract enemy spawn pools & live mission tracking, pilot profiles, and flight journals in one streamlined desktop app.
+
+---
+
+## Feature Overview
+
+| Module | Highlights |
+|---|---|
+| **Live Location & 5-Mode Overlay** | Real-time `Game.log` location panel; LIVE / PTU isolation by account + channel; frameless overlay with **Normal / Trade / Mining / Route / Mission** modes & click-through lock |
+| **Ship Loadout Workbench** | Swap weapons, missiles, components & flight blades; SCM / NAV power allocation console, flight & armor specs, `SB1:` share codes, diff shopping list & multi-stop buying routes |
+| **Blueprint Fabricator Simulator** | Blueprint slots, minimum material quality floors, quantization tiers & stat modifier curves; batch material totals with direct links to ore spots & reward contracts |
+| **Multi-Stop & Loop Trade** | Single-leg or 2–5 stop optimal / loop trade planning with demand-capped profits & partial sell tracking; 1-click push to Overlay Route mode; crew split calculator |
+| **Mining Laser Solver** | Prospector, Golem & MOLE laser / module / gadget combinations with interactive fracture curves & overload alerts; RS signature decoder, location ore maps & refinery tables |
+| **Contracts & Live Missions** | 4-tab contract details, hostile ship/ground spawn pools & Ace Pilot odds, faction rep calculators; live active-mission sync in both the main window and Overlay Mission tab |
+| **Ships, Components & Gear** | Ship card / list views with recursive default hardpoints; up to 4-way component comparison; multi-filter catalogs for FPS/ship weapons, missiles, attachments & armor |
+| **Flight Journal & Profile** | PU-only tracking (auto-filters Arena Commander); 1-click **1200×900 PNG** Daily Flight Briefing (Daily Stamps & quotes); permanent **Orbital Seal** on Pilot Profile |
+| **Onboard MFD Browser** | Independent borderless always-on-top mini-browser sized for ship MFDs with auto-zoom, auto-hiding top bar, disabled conflicting hotkeys & cookie-preserving cache cleaner |
 
 ---
 
 ## Key Features
 
-### 1. Live Location Tracking, Multi-Channel Isolation & Multi-Mode Overlay
-- Follows `Game.log` in real time and switches to the local intel panel as soon as you arrive at a station, landing zone, or outpost—showing armistice/monitored status, freight elevators, auto-load support, max container size, trade terminals, and local loot spawn spots.
-- **LIVE / PTU Channel Isolation & 1-Click Switch**: Displays the active game channel (`LIVE`, `PTU`, `EPTU`, `HOTFIX`, etc.) in the title bar and lets you switch between installed channels with one click. Flight journals, career stats, and blueprint progress are strictly isolated per **account + channel**, so PTU sessions never pollute LIVE progress.
-- Standalone frameless always-on-top overlay with opacity control, click-through lock (`Ctrl+Alt+L`, with a clickable top-right Unlock pill), toggle hotkey (`Ctrl+Alt+H`), and three dedicated modes:
-  - **Normal**: Full local intel tabs (Place info, Shops, Trade, Supplies) plus live session kills, deaths, and net aUEC.
-  - **Trade**: Automatically recommends safe intra-system routes for your current or selected ship with *From here*, *Auto-load only*, and *Show all* filters. Once selected, guides you through a 2-stage Buy → Sell workflow with dedicated arrival alerts, demand-capped profit estimates, multi-stop partial sell tracking, and death/wrong-cargo/quit safeguards. Buying cargo without an active route automatically pops up top sell destinations.
+### 1. Live Location Tracking, Channel Isolation & 5-Mode Overlay
+- **Live Location Panel**: Follows `Game.log` in real time to display armistice/monitored status, freight elevators, auto-load support, max container size, trade terminals, and local loot spawn spots upon arrival.
+- **LIVE / PTU Multi-Channel Isolation**: Displays the active game channel (`LIVE`, `PTU`, `EPTU`, `HOTFIX`) in the title bar with 1-click switching. Flight journals, career stats, and blueprint progress are strictly isolated per **account + channel**, keeping PTU runs separate from LIVE.
+- **Standalone Always-on-Top Overlay**: Hairline-border translucent window with opacity slider, click-through lock (leaving a clickable top-right *Unlock* pill), system tray controls, and five dedicated modes:
+  - **Normal**: Local intel tabs (Place info, Shops, Trade, Supplies) plus live session kills, deaths, and net aUEC.
+  - **Trade**: Recommends safe intra-system routes for your current or chosen ship with *From here* and *Auto-load only* filters; Buy → Sell two-stage guidance with demand-capped profits and automatic sell suggestions on ad-hoc purchases.
+  - **Route**: Tracks multi-stop / loop trade routes and loadout shopping routes step-by-step across stops.
   - **Mining**: Keeps the RS radar signature decoder and ore reference table right on screen during flight.
-- Optional overlay event popups for cargo sales, vehicle kills, incapacitation, death, and respawn.
+  - **Mission**: Syncs active contract objectives in real time with collapsible enemy spawn pools and manual dismiss / clear-all controls.
 
-### 2. Onboard Entertainment System (MFD Mini-Browser)
-> ⚠ This feature has noticeable CPU/GPU overhead when open; use as needed. It consumes zero resources when closed.
-- Independent frameless always-on-top WebView2 window that resizes freely to fit over a ship MFD, with opacity control and click-through lock.
-- Web pages auto-scale smoothly with window width (plus manual zoom fine-tuning), browser hotkeys are disabled to prevent conflicts with game keybinds, and the top bar auto-hides whenever focus leaves the window or click-through is locked.
-- Quick-launch buttons for **Bilibili / YouTube / Ximalaya FM / Bing Search**; cache is stored locally in `data/entertainment/` with a dedicated Settings tool to clear media cache while keeping cookies/logins intact.
+### 2. Ship Loadout Workbench
+- Swap weapons, missiles, shields, power plants, coolers, quantum drives, radars, and flight blades (Stock / PHB Handling / TSB Speed); sync matching hardpoints in one click, save multiple local presets, and import/export via `SB1:` share codes.
+- Built-in **Power Allocation Console** (SCM / NAV toggle) dynamically updating shield pips, weapon capacitor recharge & sustained DPS, mobility curves, cooling load, and approximate EM / IR signatures, alongside full flight specs, armor health / damage reduction / deflection / resistances, and vital hull part HP.
+- **Diff Shopping List & Buying Routes**: Automatically diffs your custom build against stock (plus manual additions), plans shortest-distance or lowest-price multi-stop shopping routes, pushes them straight to the Overlay, and checks items off automatically as you purchase in-game.
 
-### 3. Ships, Components, Weapons & Armor Catalogs
-- **Ships**: Card and list views with Pledge USD / in-game aUEC / cargo SCU sorting, manufacturer & role filters, hide-concept toggle, fuel tanks, default hardpoints, and official Loaner ships.
-- **Ship Components**: Filter and sort by type (Power Plant, Shield, Cooler, Quantum Drive, Radar), class (Military / Industrial / Civilian / Stealth / Competition), grade (A–D), and size (S1–S4), plus **side-by-side comparison of up to 4 components**.
-- **Weapons & Gear**: Covers FPS weapons, ship weapons, missiles, attachments, and all armor slots with dynamic sub-filters and sorting.
+### 3. Blueprint Fabricator Simulator & Blueprint Catalog
+- Inspect blueprint slots, minimum material quality floors, quantization tiers, and stat modifier curves; tune material quality (0–1000) and batch counts to compute total BOM and jump directly to ore locations or blueprint reward contracts.
+- Track blueprint crafting times, materials, and origins; ownership is saved per unique item class and isolated per account + channel.
 
-### 4. Trade Route Planner, Mining Helper & Crew Split Calculator
-- **Trade Routes**: Plans profitable runs for your ship/SCU/budget with multi-word place & commodity search, *This system only*, *Safe zones only*, and *Auto-load only* filters, plus 1-click push to the Trade Overlay. Includes a crew trade/hauling split calculator.
-- **Mining Helper**: Real-time RS signature decoder, refinery yield bonuses & method comparisons, and ore/location distribution tables for ship, ROC/FPS, and salvage.
+### 4. Multi-Stop / Loop Trade & Mining Helper
+- **Trade Route Planner**: Plans single-leg and 2–5 stop optimal or automatic loop runs tailored to your ship SCU and budget, with bilingual multi-word search, *This system only*, *Safe zones only*, and *Auto-load only* filters, plus a crew payout split calculator.
+- **Mining Laser Solver**: Interactive fracture-power curves, optimal laser / module / gadget solver, and minimum-power overload alerts for the Prospector, Drake Golem, and MOLE (solo / duo / full crew).
+- **Mining Reference**: Real-time RS signature decoder, location & rock-type ore distribution tables, and refinery yield / method comparisons.
 
-### 5. Contracts, Reputation, Blueprints, Pilot Profile & Journal
-- **Contracts & Reputation**: Unpacked contract listings, payouts, and a dedicated Faction Reputation Requirements view; clickable contract links directly from blueprint origins.
-- **Blueprints**: Crafting time, materials, and origin breakdown; manual ownership is stored by unique item class (`cls`) and isolated by account + channel.
-- **Pilot Profile & Daily Briefing**: Tracks Persistent Universe (PU) sessions only (auto-filtering Arena Commander), with 1-click 1200×820 PNG Daily Flight Briefing export.
+### 5. Contracts, Reputation & Live Mission Tracker
+- **4-Tab Contract Details** (*Overview / Enemy Spawns / Rules & Reqs / Calculator*): Cargo topology, rep and crimestat requirements, cooldown and sharing rules, solo/party rep rank-up calculator, and partial completion payout tables.
+- **Enemy AI Spawn Pools**: Lists hostile ship pools (clickable into ship details), ground troop loadouts, wildlife spawns, and max AI skill levels with explicit odds for Ace Pilots, interdictions, and reinforcement waves.
+- **Live Mission Tracking**: Tracks active in-game missions at the top of the Contracts page and in the Overlay *Mission* tab, with built-in anti-stuck safeguards and cleanup controls.
 
-### 6. Built-in Localization & Customizable Themes
-- Ships with official `Data.p4k` English keys and a compressed community Chinese dictionary ready offline, with 3 dictionary source modes (*Built-in / Community GitHub / CN Mirror*) and English / Chinese / Bilingual UI modes.
-- Multiple dark/light themes, UI styles (Modern / Round / Sharp / Sci-Fi), custom RGB colors, card opacity & blur toggles, and official Fankit or custom local backgrounds.
+### 6. Ships, Components & Weapons/Armor Catalogs
+- **Ships**: Card and list views sorted by Pledge USD, in-game aUEC, or cargo SCU, with hide-concept filter, armor & fuel specs, recursive default hardpoint trees, and official Loaner ships.
+- **Ship Components**: Filter and sort by type, class, grade, and size with **side-by-side comparison of up to 4 components**.
+- **Weapons & Gear**: Covers FPS weapons, ship weapons, missiles, attachments, and every armor slot.
+
+### 7. Pilot Profile, Orbital Seal & Daily Flight Briefing
+- Tracks Persistent Universe (PU) sessions only, automatically filtering out Arena Commander (AC).
+- **Daily Flight Briefing**: Export or copy a **1200×900 PNG** daily poster featuring 1–3 dynamic *Daily Stamps*, multi-facet *Praise Quotes* (with a *Shuffle* toggle), and up to 6 highlight events.
+- **Orbital Seal**: Awards a permanent playstyle title and profile summary on your Pilot Profile based on long-term flight history.
+
+### 8. Onboard Entertainment System (MFD Mini-Browser)
+> [!WARNING]
+> Opening the MFD browser spawns an independent WebView2 process with noticeable CPU/GPU usage; use as needed. Closing it frees all resources immediately.
+
+- Frameless always-on-top mini-browser sized to align over a ship MFD, with opacity control and click-through lock.
+- Auto-scales web content to window width, hides top controls on blur or click-through lock, and disables browser hotkeys to avoid conflicts with game bindings.
+- Quick links for **Bilibili / YouTube / Ximalaya FM / Bing**; stores cache separately in `data/entertainment/` with a Settings tool to clear cache while preserving cookies/logins.
+
+### 9. Built-In Localization & Customizable Appearance
+- Ships with built-in English and community Chinese dictionaries ready offline, with 3 source modes (*Built-in / Community GitHub / CN Mirror*), automatic 6-hour update checks, and English / Chinese / Bilingual UI modes.
+- Multiple dual-hue dark/light themes, custom RGB accents, acrylic blur and transparency controls, official Fankit or custom local backgrounds, and minimize-to-system-tray support.
 
 ---
 
@@ -58,47 +100,52 @@ Starboard can sit on a second monitor or float as a translucent always-on-top ov
 - **Contains no macros, scripts, automation, or TOS-violating features.**
 
 ### 100% Local, Zero Data Collection
-- Runs entirely on your local machine with **no cloud account, no telemetry, no analytics, and no ads**.
-- All settings, blueprint marks, journal caches, and overrides stay in `data/` inside your installation folder and can be backed up or deleted anytime.
-- Outbound network requests are strictly limited to UEX trade data, community Chinese dictionary updates, public RSI citizen profiles, and Star Citizen Wiki vehicle images/commodity names.
+- Runs completely locally with **no cloud accounts, no telemetry, no analytics, and no ads**.
+- All preferences, blueprint progress, flight journals, and browser caches stay inside `data/` in your install folder, so you can back up or delete them anytime.
+- Outbound network requests are strictly limited to UEX trade data, community dictionary updates, public RSI citizen profiles, and Star Citizen Wiki vehicle info.
 
 ---
 
 ## Installation & Lossless Upgrade
 
-### Requirements
-- Windows 10 / Windows 11 (64-bit)
-- `.NET Framework 4.8` and `Microsoft Edge WebView2 Runtime` (auto-checked on launch with official Microsoft links if missing).
+| Requirement | Details |
+|---|---|
+| Operating System | Windows 10 / Windows 11 (64-bit) |
+| Runtime Dependencies | `.NET Framework 4.8` & `Microsoft Edge WebView2 Runtime` (auto-checked on launch with official Microsoft links) |
+| Privileges | Installs under your user directory (**no administrator privileges required**) |
 
-### Install / Upgrade
-1. Download the latest `Starboard-Setup-*.exe` from [Releases](https://github.com/CuteSharkBee/Starboard---StarCitizen-Toolbox-Release/releases/latest).
-2. Run the installer to install under your user directory (no administrator privileges required).
-3. **Lossless Upgrade**: Running a newer installer automatically detects your existing folder, closes any running tray instance cleanly, and preserves your `data/` and `cache/` folders (settings, blueprints, journals, and custom backgrounds).
+1. Download the latest `Starboard-Setup-*.exe` from the [Official Website](https://starboard.kawaiisaki.com) (with Cloudflare mirror) or [GitHub Releases](https://github.com/CuteSharkBee/Starboard---StarCitizen-Toolbox-Release/releases/latest).
+2. Run the installer directly to install.
+3. **Lossless Upgrade**: Running a newer installer automatically locates your existing folder, closes any running tray instance cleanly, and preserves your `data/` and `cache/` folders (settings, loadouts, blueprints, journals, and custom backgrounds).
 
-> Because the executable is unsigned and tamper-protected, Windows Defender or some antivirus software may show a false positive. Verify the download is from this official repository and allow it if prompted.
+> [!NOTE]
+> Because the executable is not commercially code-signed and includes tamper protection, Windows Defender or some antivirus software may raise a false positive. Verify the download is from an official channel above and allow it if prompted.
 
 ---
 
 ## Data Sources
 
-- **Item stats, blueprints, contracts, reputation, loot, mining & place names**: Unpacked from Star Citizen's `Data.p4k` (build `4.10.201.48085`). Presence in client files does not guarantee live availability.
-- **Prices, stock, shops & orbital distances**: Community-reported via [UEX](https://uexcorp.space), synced daily with manual refresh support.
-- **Community Chinese Dictionary**: Built-in baseline with optional updates from [StarCitizenToolBox/LocalizationData](https://github.com/StarCitizenToolBox/LocalizationData) or CN mirrors.
-- **Vehicle images & fallback commodity names**: Public Star Citizen Wiki API.
-- **Personal stats & journals**: Derived locally from `Game.log` during play.
+| Category | Source | Notes |
+|---|---|---|
+| Item stats, blueprints, contracts, rep, loot, mining & place names | *Star Citizen* client data | Authoritative reference; presence in client files does not guarantee live availability |
+| Commodity prices, stock, shops & orbital distances | [UEX](https://uexcorp.space) community reports | Synced daily with manual refresh; for planning reference |
+| Community Chinese Dictionary | Built-in baseline / [StarCitizenToolBox/LocalizationData](https://github.com/StarCitizenToolBox/LocalizationData) | Built-in, GitHub, and CN Mirror modes |
+| Vehicle specs, hardpoints & imagery | Star Citizen Wiki API & public RSI profiles | Fetched on demand and cached locally |
+| Personal stats & flight journals | Local `Game.log` | Derived locally during gameplay, not fetched from CIG servers |
 
 ---
 
 ## Feedback & Community
 
-- QQ Group: `2152083287`
-- Bug reports & feature requests: [GitHub Issues](https://github.com/CuteSharkBee/Starboard---StarCitizen-Toolbox-Release/issues)
-- New to *Star Citizen*? Feel free to use referral code [`STAR-FVQW-LV43`](https://robertsspaceindustries.com/enlist?referral=STAR-FVQW-LV43).
+- **QQ Community Group**: `2152083287`
+- **Bug Reports & Feature Requests**: [GitHub Issues](https://github.com/CuteSharkBee/Starboard---StarCitizen-Toolbox-Release/issues)
+- **Source Access**: Published as closed-source binaries to deter unauthorized repackaging and resale. If you would like to collaborate on features or fixes, reach out in the community group.
+- **Referral Code**: New to *Star Citizen*? Feel free to use [`STAR-FVQW-LV43`](https://robertsspaceindustries.com/enlist?referral=STAR-FVQW-LV43). Fly safe!
 
 ---
 
 ## License & Legal Notice
 
-- Free for community use. **Commercial use, paid distribution, resale, and unauthorized modification or repackaging are strictly prohibited** (see [LICENSE](LICENSE)).
-- Unofficial community-made fan project; not affiliated with, sponsored by, or endorsed by Cloud Imperium Games or Roberts Space Industries. Star Citizen®, Squadron 42®, Roberts Space Industries®, and Cloud Imperium® are registered trademarks of Cloud Imperium Rights LLC.
+- Free for personal, non-commercial community use. **Commercial use, paid distribution, resale, and unauthorized modification or repackaging are strictly prohibited** (see [LICENSE](LICENSE)).
+- Unofficial community-made fan tool; not affiliated with, sponsored by, or endorsed by Cloud Imperium Games or Roberts Space Industries. Star Citizen®, Squadron 42®, Roberts Space Industries®, and Cloud Imperium® are registered trademarks of Cloud Imperium Rights LLC.
 - Community badges, manufacturer logos, and wallpapers are sourced from the official Star Citizen Fankit under the Fankit Agreement.
