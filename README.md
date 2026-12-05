@@ -6,7 +6,7 @@
 
 **《星际公民》一体化桌面随行信息终端与游戏内悬浮窗**
 
-[![Version](https://img.shields.io/badge/Version-261205.2.2%20BETA-4cc2ff?style=flat-square)](https://github.com/CuteSharkBee/Starboard---StarCitizen-Toolbox-Release/releases/latest)
+[![Version](https://img.shields.io/badge/Version-261206.2.3%20BETA-4cc2ff?style=flat-square)](https://github.com/CuteSharkBee/Starboard---StarCitizen-Toolbox-Release/releases/latest)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20x64-0284c7?style=flat-square)](#安装与无损升级)
 [![Safety](https://img.shields.io/badge/Game.log-Strict%20Read--Only-3dd68c?style=flat-square)](#安全性与隐私保护)
 [![QQ Group](https://img.shields.io/badge/QQ%20群-2152083287-8b7dff?style=flat-square)](#反馈与社区支持)
@@ -17,7 +17,7 @@
 
 > **Starboard（右舷）**：在传统航海与太空航行中，面向船头时的右侧被称为 *Starboard*，词源来自古英语 *stēorbord*。在航行灯规范里，右舷灯为绿色，象征通畅与安全航道；中文「星舷」则取「星海之舷」之意。愿各位公民航途顺遂，跃迁平安。
 
-**星舷 Starboard**（当前版本 **Ver. 261205.2.2 BETA**）可置于副屏常驻，亦可切换为半透明置顶悬浮窗叠加于游戏画面之上。程序仅以只读方式读取本地 `Game.log`，内置官方英文基线与社区中文词典，将实时位置追踪、多频道隔离、模拟改装工作台、蓝图制造模拟、采矿激光求解器、多站与回环跑商导航、合约敌方刷新池与实时任务追踪、个人资料与一日航行简报整合于同一界面，提供低干扰、高效率的随行查询体验。
+**星舷 Starboard**（当前版本 **Ver. 261206.2.3 BETA**）可置于副屏常驻，亦可切换为半透明置顶悬浮窗叠加于游戏画面之上。程序仅以只读方式读取本地 `Game.log`，内置官方英文基线与社区中文词典，将实时位置追踪、多频道隔离、模拟改装工作台、蓝图制造模拟、采矿激光求解器、多站与回环跑商导航、合约敌方刷新池与实时任务追踪、个人资料与一日航行简报整合于同一界面，提供低干扰、高效率的随行查询体验。
 
 ---
 
