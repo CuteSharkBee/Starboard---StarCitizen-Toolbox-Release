@@ -34,7 +34,7 @@
 | **Contracts & Live Missions** | 4-tab contract details, hostile ship/ground spawn pools & Ace Pilot odds, faction rep calculators; live active-mission sync in both the main window and Overlay Mission tab |
 | **Ships, Components & Gear** | Ship card / list views with recursive default hardpoints; up to 4-way component comparison; multi-filter catalogs for FPS/ship weapons, missiles, attachments & armor |
 | **Flight Journal & Profile** | PU-only tracking (auto-filters Arena Commander); 1-click **1200×900 PNG** Daily Flight Briefing (Daily Stamps & quotes); permanent **Orbital Seal** on Pilot Profile |
-| **Onboard MFD Browser** | Independent borderless always-on-top mini-browser sized for ship MFDs with auto-zoom, auto-hiding top bar, disabled conflicting hotkeys & cookie-preserving cache cleaner |
+| **Onboard Entertainment System** | Independent borderless always-on-top mini-browser with auto-zoom, auto-hiding top bar, disabled conflicting hotkeys & cookie-preserving cache cleaner |
 
 ---
 
@@ -81,11 +81,11 @@
 - **Daily Flight Briefing**: Export or copy a **1200×900 PNG** daily poster featuring 1–3 dynamic *Daily Stamps*, multi-facet *Praise Quotes* (with a *Shuffle* toggle), and up to 6 highlight events.
 - **Orbital Seal**: Awards a permanent playstyle title and profile summary on your Pilot Profile based on long-term flight history.
 
-### 8. Onboard Entertainment System (MFD Mini-Browser)
+### 8. Onboard Entertainment System
 > [!WARNING]
-> Opening the MFD browser spawns an independent WebView2 process with noticeable CPU/GPU usage; use as needed. Closing it frees all resources immediately.
+> Opening the Onboard Entertainment System spawns an independent WebView2 process with noticeable CPU/GPU usage; use as needed. Closing it frees all resources immediately.
 
-- Frameless always-on-top mini-browser sized to align over a ship MFD, with opacity control and click-through lock.
+- Frameless always-on-top mini-browser with free resizing, opacity control, and click-through lock.
 - Auto-scales web content to window width, hides top controls on blur or click-through lock, and disables browser hotkeys to avoid conflicts with game bindings.
 - Quick links for **Bilibili / YouTube / Ximalaya FM / Bing**; stores cache separately in `data/entertainment/` with a Settings tool to clear cache while preserving cookies/logins.
 
