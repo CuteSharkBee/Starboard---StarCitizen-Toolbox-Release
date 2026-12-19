@@ -6,7 +6,7 @@
 
 **All-in-One Desktop Companion Terminal & In-Game Overlay for *Star Citizen***
 
-[![Version](https://img.shields.io/badge/Version-261208.2.6%20BETA-4cc2ff?style=flat-square)](https://github.com/CuteSharkBee/Starboard---StarCitizen-Toolbox-Release/releases/latest)
+[![Version](https://img.shields.io/badge/Version-261219.3.0%20BETA-4cc2ff?style=flat-square)](https://github.com/CuteSharkBee/Starboard---StarCitizen-Toolbox-Release/releases/latest)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20x64-0284c7?style=flat-square)](#installation--lossless-upgrade)
 [![Safety](https://img.shields.io/badge/Game.log-Strict%20Read--Only-3dd68c?style=flat-square)](#security--privacy)
 [![QQ Group](https://img.shields.io/badge/QQ%20Group-2152083287-8b7dff?style=flat-square)](#feedback--community)
@@ -17,7 +17,7 @@
 
 > **Starboard**: In maritime and spacefaring tradition, the right-hand side of a vessel when facing forward is called *Starboard* (from Old English *stēorbord*). Under navigation light conventions, the starboard light is green, symbolizing clear passage and safe waters. May your flights be smooth and your quantum jumps safe. See you in the 'verse!
 
-**Starboard** (**Ver. 261208.2.6 BETA**) can run on a second monitor or float as a translucent, always-on-top overlay directly over your game. It reads your local `Game.log` in strict read-only mode and combines live location intel & an In-Transit Flight Dashboard, multi-channel isolation, Wikelo Emporium catalog, Executive Hangar & CZ/PAF/OLP timers with online sync, a Ship Loadout Workbench, Blueprint Fabricator Simulator, Mining Laser Solver, multi-stop/loop trade routing, contract enemy spawn pools & live mission tracking, pilot profiles, and flight journals in one streamlined desktop app.
+**Starboard** (**Ver. 261219.3.0 BETA**) can run on a second monitor or float as a translucent, always-on-top overlay directly over your game. It reads your local `Game.log` in strict read-only mode and combines live location intel & an In-Transit Flight Dashboard, multi-channel isolation, Wikelo Emporium catalog, Executive Hangar & CZ/PAF/OLP timers with online sync, a Ship Loadout Workbench, Blueprint Fabricator Simulator, Mining Laser Solver, multi-stop/loop trade routing, contract enemy spawn pools & live mission tracking, pilot profiles, and flight journals in one streamlined desktop app.
 
 ---
 
@@ -26,7 +26,7 @@
 | Module | Highlights |
 |---|---|
 | **Live Location & 7-Mode Overlay** | Real-time `Game.log` location panel & In-Transit Dashboard (with Pure Mode); LIVE / PTU isolation by account + channel; frameless overlay with **Normal / Place / Trade / Route / Mining / Mission / Timers** modes, top-pinned ready alerts, category notification toggles & click-through lock |
-| **Wikelo Emporium & Activity Timers** | Complete 71-entry Wikelo exchange catalog with ship detail links; Pyro Executive Hangar 5-light cycle & 16 CZ / PAF / OLP keycard printer timers with dual-source Xyxyll / CZTimers sync & offset calibration |
+| **Wikelo Emporium & Activity Timers** | Complete 76-entry Wikelo exchange catalog with ship detail links; Pyro Executive Hangar 5-light cycle & 16 CZ / PAF / OLP keycard printer timers with dual-source Xyxyll / CZTimers sync & offset calibration |
 | **Ship Loadout Workbench** | Swap weapons, missiles, components & flight blades; SCM / NAV power allocation console, flight & armor specs, `SB1:` share codes, diff shopping list & multi-stop buying routes |
 | **Blueprint Fabricator Simulator** | Blueprint slots, minimum material quality floors, quantization tiers & stat modifier curves; batch material totals with direct links to ore spots & reward contracts |
 | **Multi-Stop & Loop Trade** | Single-leg or 2–5 stop optimal / loop trade planning with demand-capped profits & partial sell tracking; 1-click push to Overlay Route mode; crew split calculator |
