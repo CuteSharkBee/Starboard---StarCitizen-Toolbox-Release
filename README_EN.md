@@ -6,7 +6,7 @@
 
 **All-in-One Desktop Companion Terminal & In-Game Overlay for *Star Citizen***
 
-[![Version](https://img.shields.io/badge/Version-261222.3.2%20BETA-4cc2ff?style=flat-square)](https://github.com/CuteSharkBee/Starboard---StarCitizen-Toolbox-Release/releases/latest)
+[![Version](https://img.shields.io/badge/Version-261222.3.3%20BETA-4cc2ff?style=flat-square)](https://github.com/CuteSharkBee/Starboard---StarCitizen-Toolbox-Release/releases/latest)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20x64-0284c7?style=flat-square)](#installation--lossless-upgrade)
 [![Safety](https://img.shields.io/badge/Game.log-Strict%20Read--Only-3dd68c?style=flat-square)](#security--privacy)
 [![QQ Group](https://img.shields.io/badge/QQ%20Group-2152083287-8b7dff?style=flat-square)](#feedback--community)
@@ -17,7 +17,7 @@
 
 > **Starboard**: In maritime and spacefaring tradition, the right-hand side of a vessel when facing forward is called *Starboard* (from Old English *stēorbord*). Under navigation light conventions, the starboard light is green, symbolizing clear passage and safe waters. May your flights be smooth and your quantum jumps safe. See you in the 'verse!
 
-**Starboard** (**Ver. 261222.3.2 BETA**) can run on a second monitor or float as a translucent, always-on-top overlay directly over your game. It reads your local `Game.log` in strict read-only mode and combines live location intel & an In-Transit Flight Dashboard, live telemetry & the **Starboard Bridge** LAN touch console, multi-channel isolation, Wikelo Emporium catalog, Executive Hangar & CZ/PAF/OLP timers with online sync, a Ship Loadout Workbench, Blueprint Fabricator Simulator, Mining Laser Solver, multi-stop/loop trade routing, contract enemy spawn pools & live mission tracking, pilot profiles, and flight journals in one streamlined desktop app.
+**Starboard** (**Ver. 261222.3.3 BETA**) can run on a second monitor or float as a translucent, always-on-top overlay directly over your game. It reads your local `Game.log` in strict read-only mode and combines live location intel & an In-Transit Flight Dashboard, live telemetry & the **Starboard Bridge** LAN touch console, multi-channel isolation, Wikelo Emporium catalog, Executive Hangar & CZ/PAF/OLP timers with online sync, a Ship Loadout Workbench, Blueprint Fabricator Simulator, Mining Laser Solver, multi-stop/loop trade routing, contract enemy spawn pools & live mission tracking, pilot profiles, and flight journals in one streamlined desktop app.
 
 ---
 
@@ -42,6 +42,7 @@
 ## Key Features
 
 ### 1. Live Location Tracking, Channel Isolation & 8-Mode Overlay
+- **Mode bar** — Choose which modes to show in Settings. When space runs out, the bar switches to a dropdown by default. Disable auto-collapse to scroll horizontally with the mouse wheel.
 - **Live Location Panel & In-Transit Dashboard**: Follows `Game.log` in real time to display armistice/monitored status, freight elevators, auto-load support, max container size, trade terminals, and local loot spawn spots upon arrival; automatically displays an In-Transit Dashboard between stops (current ship, session stats, active route, missions, and timers) with an optional Pure Mode.
 - **LIVE / PTU Multi-Channel Isolation & Offline Pilot Memory**: Displays the active game channel (`LIVE`, `PTU`, `EPTU`, `HOTFIX`) in the title bar with 1-click switching. Flight journals, career stats, and blueprint progress are strictly isolated per **account + channel**, remembering the last logged-in pilot while offline without merging accounts.
 - **Standalone Always-on-Top Overlay**: Hairline-border translucent window with opacity slider, click-through lock (leaving a clickable top-right *Unlock* pill), category notification toggles, system tray controls, and eight dedicated modes:
