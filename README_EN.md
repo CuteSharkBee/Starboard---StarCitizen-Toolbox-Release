@@ -6,7 +6,7 @@
 
 **All-in-One Desktop Companion Terminal & In-Game Overlay for *Star Citizen***
 
-[![Version](https://img.shields.io/badge/Version-261220.3.1%20BETA-4cc2ff?style=flat-square)](https://github.com/CuteSharkBee/Starboard---StarCitizen-Toolbox-Release/releases/latest)
+[![Version](https://img.shields.io/badge/Version-261222.3.2%20BETA-4cc2ff?style=flat-square)](https://github.com/CuteSharkBee/Starboard---StarCitizen-Toolbox-Release/releases/latest)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20x64-0284c7?style=flat-square)](#installation--lossless-upgrade)
 [![Safety](https://img.shields.io/badge/Game.log-Strict%20Read--Only-3dd68c?style=flat-square)](#security--privacy)
 [![QQ Group](https://img.shields.io/badge/QQ%20Group-2152083287-8b7dff?style=flat-square)](#feedback--community)
@@ -17,7 +17,7 @@
 
 > **Starboard**: In maritime and spacefaring tradition, the right-hand side of a vessel when facing forward is called *Starboard* (from Old English *stēorbord*). Under navigation light conventions, the starboard light is green, symbolizing clear passage and safe waters. May your flights be smooth and your quantum jumps safe. See you in the 'verse!
 
-**Starboard** (**Ver. 261220.3.1 BETA**) can run on a second monitor or float as a translucent, always-on-top overlay directly over your game. It reads your local `Game.log` in strict read-only mode and combines live location intel & an In-Transit Flight Dashboard, live telemetry & the **Starboard Bridge** LAN touch console, multi-channel isolation, Wikelo Emporium catalog, Executive Hangar & CZ/PAF/OLP timers with online sync, a Ship Loadout Workbench, Blueprint Fabricator Simulator, Mining Laser Solver, multi-stop/loop trade routing, contract enemy spawn pools & live mission tracking, pilot profiles, and flight journals in one streamlined desktop app.
+**Starboard** (**Ver. 261222.3.2 BETA**) can run on a second monitor or float as a translucent, always-on-top overlay directly over your game. It reads your local `Game.log` in strict read-only mode and combines live location intel & an In-Transit Flight Dashboard, live telemetry & the **Starboard Bridge** LAN touch console, multi-channel isolation, Wikelo Emporium catalog, Executive Hangar & CZ/PAF/OLP timers with online sync, a Ship Loadout Workbench, Blueprint Fabricator Simulator, Mining Laser Solver, multi-stop/loop trade routing, contract enemy spawn pools & live mission tracking, pilot profiles, and flight journals in one streamlined desktop app.
 
 ---
 
@@ -25,7 +25,8 @@
 
 | Module | Highlights |
 |---|---|
-| **Live Location & 7-Mode Overlay** | Real-time `Game.log` location panel & In-Transit Dashboard (with Pure Mode); LIVE / PTU isolation by account + channel; frameless overlay with **Normal / Place / Trade / Route / Mining / Mission / Timers** modes, top-pinned ready alerts, category notification toggles & click-through lock |
+| **Live Location & 8-Mode Overlay** | Real-time `Game.log` location panel & In-Transit Dashboard (with Pure Mode); LIVE / PTU isolation by account + channel; frameless overlay with **Normal / Bridge / Place / Trade / Route / Mining / Mission / Timers** modes, top-pinned ready alerts, category notification toggles & click-through lock |
+| **Live telemetry & Starboard Bridge** | The telemetry tab and LAN Bridge show a top-down ship hologram with real-time shield levels. The overlay uses compact shield bars and follows the app theme. Pair a phone or tablet via QR or PIN on a trusted network. |
 | **Wikelo Emporium & Activity Timers** | Complete 76-entry Wikelo exchange catalog with ship detail links; Pyro Executive Hangar 5-light cycle & 16 CZ / PAF / OLP keycard printer timers with dual-source Xyxyll / CZTimers sync & offset calibration |
 | **Ship Loadout Workbench** | Swap weapons, missiles, components & flight blades; SCM / NAV power allocation console, flight & armor specs, `SB1:` share codes, diff shopping list & multi-stop buying routes |
 | **Blueprint Fabricator Simulator** | Blueprint slots, minimum material quality floors, quantization tiers & stat modifier curves; batch material totals with direct links to ore spots & reward contracts |
@@ -40,11 +41,12 @@
 
 ## Key Features
 
-### 1. Live Location Tracking, Channel Isolation & 7-Mode Overlay
+### 1. Live Location Tracking, Channel Isolation & 8-Mode Overlay
 - **Live Location Panel & In-Transit Dashboard**: Follows `Game.log` in real time to display armistice/monitored status, freight elevators, auto-load support, max container size, trade terminals, and local loot spawn spots upon arrival; automatically displays an In-Transit Dashboard between stops (current ship, session stats, active route, missions, and timers) with an optional Pure Mode.
 - **LIVE / PTU Multi-Channel Isolation & Offline Pilot Memory**: Displays the active game channel (`LIVE`, `PTU`, `EPTU`, `HOTFIX`) in the title bar with 1-click switching. Flight journals, career stats, and blueprint progress are strictly isolated per **account + channel**, remembering the last logged-in pilot while offline without merging accounts.
-- **Standalone Always-on-Top Overlay**: Hairline-border translucent window with opacity slider, click-through lock (leaving a clickable top-right *Unlock* pill), category notification toggles, system tray controls, and seven dedicated modes:
+- **Standalone Always-on-Top Overlay**: Hairline-border translucent window with opacity slider, click-through lock (leaving a clickable top-right *Unlock* pill), category notification toggles, system tray controls, and eight dedicated modes:
   - **Normal**: Session overview, pushed routes, active missions, and active timers with top-pinned ready alerts for keycards and Executive Hangar phases.
+  - **Bridge** shows flight information and compact shield bars alongside quick controls. It follows the app theme and works without enabling LAN access.
   - **Place**: Local intel tabs (Place info, Shops, Trade, Supplies).
   - **Trade**: Recommends safe intra-system routes for your current or chosen ship with *From here* and *Auto-load only* filters; Buy → Sell two-stage guidance with demand-capped profits and automatic sell suggestions on ad-hoc purchases.
   - **Route**: Tracks multi-stop / loop trade routes and loadout shopping routes step-by-step across stops.
