@@ -6,7 +6,7 @@
 
 **All-in-One Desktop Companion Terminal & In-Game Overlay for *Star Citizen***
 
-[![Version](https://img.shields.io/badge/Version-261223.3.6%20BETA-4cc2ff?style=flat-square)](https://github.com/CuteSharkBee/Starboard---StarCitizen-Toolbox-Release/releases/latest)
+[![Version](https://img.shields.io/badge/Version-261224.3.7%20Christmas-4cc2ff?style=flat-square)](https://github.com/CuteSharkBee/Starboard---StarCitizen-Toolbox-Release/releases/latest)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20x64-0284c7?style=flat-square)](#installation--lossless-upgrade)
 [![Safety](https://img.shields.io/badge/Game.log-Strict%20Read--Only-3dd68c?style=flat-square)](#security--privacy)
 [![QQ Group](https://img.shields.io/badge/QQ%20Group-2152083287-8b7dff?style=flat-square)](#feedback--community)
@@ -17,7 +17,7 @@
 
 > **Starboard**: In maritime and spacefaring tradition, the right-hand side of a vessel when facing forward is called *Starboard* (from Old English *stēorbord*). Under navigation light conventions, the starboard light is green, symbolizing clear passage and safe waters. May your flights be smooth and your quantum jumps safe. See you in the 'verse!
 
-**Starboard** (**Ver. 261223.3.6 BETA**) can run on a second monitor or float as a translucent, always-on-top overlay directly over your game. It reads your local `Game.log` in strict read-only mode and combines live location intel & an In-Transit Flight Dashboard, live telemetry & the **Starboard Bridge** LAN touch console, multi-channel isolation, Wikelo Emporium catalog, Executive Hangar & CZ/PAF/OLP timers with online sync, a Ship Loadout Workbench, Blueprint Fabricator Simulator, Mining Laser Solver, multi-stop/loop trade routing, contract enemy spawn pools & live mission tracking, pilot profiles, and flight journals in one streamlined desktop app.
+**Starboard** (**Ver. 261224.3.7 Christmas**) can run on a second monitor or float as a translucent, always-on-top overlay directly over your game. It reads your local `Game.log` in strict read-only mode and combines live location intel & an In-Transit Flight Dashboard, live telemetry & the **Starboard Bridge** LAN touch console, multi-channel isolation, Wikelo Emporium catalog, Executive Hangar & CZ/PAF/OLP timers with online sync, a Ship Loadout Workbench, Blueprint Fabricator Simulator, Mining Laser Solver, multi-stop/loop trade routing, contract enemy spawn pools & live mission tracking, pilot profiles, and flight journals in one streamlined desktop app.
 
 ---
 
@@ -26,8 +26,11 @@
 | Module | Highlights |
 |---|---|
 | **Live Location & 8-Mode Overlay** | Real-time `Game.log` location panel & In-Transit Dashboard (with Pure Mode); LIVE / PTU isolation by account + channel; frameless overlay with **Normal / Bridge / Place / Trade / Route / Mining / Mission / Timers** modes, top-pinned ready alerts, category notification toggles & click-through lock |
+| **Custom overlay** | In Settings → Overlay, save three layouts. Use Compact, Sidebar, Tiles or Free placement. In Free placement, move and resize widgets directly on your primary display. Press Esc to discard edits. Lock to let clicks pass through. High-resolution displays and many live widgets can increase GPU usage. |
+| **Quick Access** | Enable in Settings → General. Press `Alt+Q` to switch between Control Center and Starboard without moving the main window. Combine the current panel with three instruments and ship controls. Swap sides, press `Ctrl+K` to search or `Esc` to return. Each module remembers the position, size and opacity of its pinned card. If opening Quick Access is slow, switch the renderer in Settings → General and restart Starboard. |
+| **Click-through** | Enable separately under Settings → General. `Ctrl+Shift+L` toggles click-through while the overlay is visible. Both shortcuts can be changed. If they fail in game, try Game shortcut compatibility and check Last response. |
 | **Live telemetry & Starboard Bridge** | The telemetry tab and LAN Bridge show a top-down ship hologram with real-time shield levels. The overlay uses compact shield bars and follows the app theme. Pair a phone or tablet via QR or PIN on a trusted network. |
-| **Wikelo Emporium & Activity Timers** | Complete 76-entry Wikelo exchange catalog with ship detail links; Pyro Executive Hangar 5-light cycle & 16 CZ / PAF / OLP keycard printer timers with dual-source Xyxyll / CZTimers sync & offset calibration |
+| **Wikelo Emporium & Activity Timers** | Complete 76-entry Wikelo exchange catalog with ship detail links; Pyro Executive Hangar 5-light cycle & 16 CZ / PAF / OLP keycard printer timers with dual-source Xyxyll / CZTimers sync & offset calibration. The hangar timer, hangar alerts and print alerts have separate switches. Alerts use Windows notifications when the overlay is hidden. |
 | **Ship Loadout Workbench** | Swap weapons, missiles, components & flight blades; SCM / NAV power allocation console, flight & armor specs, `SB1:` share codes, diff shopping list & multi-stop buying routes |
 | **Blueprint Fabricator Simulator** | Blueprint slots, minimum material quality floors, quantization tiers & stat modifier curves; batch material totals with direct links to ore spots & reward contracts |
 | **Multi-Stop & Loop Trade** | Single-leg or 2–5 stop optimal / loop trade planning with demand-capped profits & partial sell tracking; 1-click push to Overlay Route mode; crew split calculator |
@@ -42,7 +45,7 @@
 ## Key Features
 
 ### 1. Live Location Tracking, Channel Isolation & 8-Mode Overlay
-- **Mode bar** — Choose which modes to show in Settings. When space runs out, the bar switches to a dropdown by default. Disable auto-collapse to scroll horizontally with the mouse wheel.
+- **Mode bar**. Reorder and hide modes under Settings → Overlay. On narrow windows the bar becomes a dropdown by default. Turn off auto-collapse to scroll it horizontally with the mouse wheel.
 - **Live Location Panel & In-Transit Dashboard**: Follows `Game.log` in real time to display armistice/monitored status, freight elevators, auto-load support, max container size, trade terminals, and local loot spawn spots upon arrival; automatically displays an In-Transit Dashboard between stops (current ship, session stats, active route, missions, and timers) with an optional Pure Mode.
 - **LIVE / PTU Multi-Channel Isolation & Offline Pilot Memory**: Displays the active game channel (`LIVE`, `PTU`, `EPTU`, `HOTFIX`) in the title bar with 1-click switching. Flight journals, career stats, and blueprint progress are strictly isolated per **account + channel**, remembering the last logged-in pilot while offline without merging accounts.
 - **Standalone Always-on-Top Overlay**: Hairline-border translucent window with opacity slider, click-through lock (leaving a clickable top-right *Unlock* pill), category notification toggles, system tray controls, and eight dedicated modes:
@@ -100,15 +103,15 @@
 
 ## Security & Privacy
 
-### Strictly Read-Only, Zero Risk
-- Reads only your local `Game.log` in read-only mode.
+### Game integration
+- Reads `Game.log` in read-only mode. Local game telemetry and the LAN Bridge are optional and disabled by default.
 - **Never injects into game processes, never reads game memory, and never modifies or deletes any game files.**
-- **Contains no macros, scripts, automation, or TOS-violating features.**
+- The LAN Bridge shares instrument data with paired devices. Use a trusted LAN. Manual controls require permission and use the official game interface.
 
-### 100% Local, Zero Data Collection
-- Runs completely locally with **no cloud accounts, no telemetry, no analytics, and no ads**.
+### Local data and network access
+- Starboard requires no cloud account and contains no ads or analytics.
 - All preferences, blueprint progress, flight journals, and browser caches stay inside `data/` in your install folder, so you can back up or delete them anytime.
-- Outbound network requests are strictly limited to UEX trade data, community dictionary updates, public RSI citizen profiles, and Star Citizen Wiki vehicle info.
+- Online features include UEX, Wiki data, dictionary and software updates, timer sources and network time. Avatar and profile lookups send your handle to RSI. Diagnostics check UEX, Wiki, GitHub and RSI on demand. The onboard browser connects to websites you visit.
 
 ---
 
