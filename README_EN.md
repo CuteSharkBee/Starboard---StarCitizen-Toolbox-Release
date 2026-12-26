@@ -6,7 +6,7 @@
 
 **All-in-One Desktop Companion Terminal & In-Game Overlay for *Star Citizen***
 
-[![Version](https://img.shields.io/badge/Version-261224.3.7%20Christmas-4cc2ff?style=flat-square)](https://github.com/CuteSharkBee/Starboard---StarCitizen-Toolbox-Release/releases/latest)
+[![Version](https://img.shields.io/badge/Version-261226.3.9%20BETA-4cc2ff?style=flat-square)](https://github.com/CuteSharkBee/Starboard---StarCitizen-Toolbox-Release/releases/latest)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20x64-0284c7?style=flat-square)](#installation--lossless-upgrade)
 [![Safety](https://img.shields.io/badge/Game.log-Strict%20Read--Only-3dd68c?style=flat-square)](#security--privacy)
 [![QQ Group](https://img.shields.io/badge/QQ%20Group-2152083287-8b7dff?style=flat-square)](#feedback--community)
@@ -17,7 +17,7 @@
 
 > **Starboard**: In maritime and spacefaring tradition, the right-hand side of a vessel when facing forward is called *Starboard* (from Old English *stēorbord*). Under navigation light conventions, the starboard light is green, symbolizing clear passage and safe waters. May your flights be smooth and your quantum jumps safe. See you in the 'verse!
 
-**Starboard** (**Ver. 261224.3.7 Christmas**) can run on a second monitor or float as a translucent, always-on-top overlay directly over your game. It reads your local `Game.log` in strict read-only mode and combines live location intel & an In-Transit Flight Dashboard, live telemetry & the **Starboard Bridge** LAN touch console, multi-channel isolation, Wikelo Emporium catalog, Executive Hangar & CZ/PAF/OLP timers with online sync, a Ship Loadout Workbench, Blueprint Fabricator Simulator, Mining Laser Solver, multi-stop/loop trade routing, contract enemy spawn pools & live mission tracking, pilot profiles, and flight journals in one streamlined desktop app.
+**Starboard** (**Ver. 261226.3.9 BETA**) can run on a second monitor or float as a translucent, always-on-top overlay directly over your game. It reads your local `Game.log` in strict read-only mode and combines live location intel & an In-Transit Flight Dashboard, live telemetry & the **Starboard Bridge** LAN touch console, multi-channel isolation, Wikelo Emporium catalog, Executive Hangar & CZ/PAF/OLP timers with online sync, a Ship Loadout Workbench, Blueprint Fabricator Simulator, Mining Laser Solver, multi-stop/loop trade routing, contract enemy spawn pools & live mission tracking, pilot profiles, and flight journals in one streamlined desktop app.
 
 ---
 
@@ -34,7 +34,7 @@
 | **Ship Loadout Workbench** | Swap weapons, missiles, components & flight blades; SCM / NAV power allocation console, flight & armor specs, `SB1:` share codes, diff shopping list & multi-stop buying routes |
 | **Blueprint Fabricator Simulator** | Blueprint slots, minimum material quality floors, quantization tiers & stat modifier curves; batch material totals with direct links to ore spots & reward contracts |
 | **Multi-Stop & Loop Trade** | Single-leg or 2–5 stop optimal / loop trade planning with demand-capped profits & partial sell tracking; 1-click push to Overlay Route mode; crew split calculator |
-| **Mining Laser Solver** | Prospector, Golem & MOLE laser / module / gadget combinations with interactive fracture curves & overload alerts; RS signature decoder, location ore maps & refinery tables |
+| **Mining Laser Solver** | Set quality per laser on the Prospector, Golem and MOLE. Try module and gadget combinations, check fracture curves and overload alerts, decode RS signatures, and compare deposits and refineries. |
 | **Contracts & Live Missions** | 4-tab contract details, hostile ship/ground spawn pools & Ace Pilot odds, faction rep calculators; live active-mission sync in both the main window and Overlay Mission tab |
 | **Ships, Components & Gear** | Ship card / list views with recursive default hardpoints; up to 4-way component comparison; multi-filter catalogs for FPS/ship weapons, missiles, attachments & armor |
 | **Flight Journal & Profile** | PU-only tracking (auto-filters Arena Commander); 1-click **1200×900 PNG** Daily Flight Briefing (Daily Stamps & quotes); permanent **Orbital Seal** on Pilot Profile |
@@ -59,6 +59,7 @@
   - **Timers**: Live Executive Hangar cycle and CZ / PAF / OLP keycard printer cooldowns with one-click restart and sync controls.
 
 ### 2. Ship Loadout Workbench
+- The workbench uses hardpoints and pilot weapon assignments from LIVE 5.0.205.51942. When you open an older build, the editor keeps compatible parts and resets invalid selections. The saved build stays unchanged until you save it.
 - Swap weapons, missiles, shields, power plants, coolers, quantum drives, radars, and flight blades (Stock / PHB Handling / TSB Speed); sync matching hardpoints in one click, save multiple local presets, and import/export via `SB1:` share codes.
 - Built-in **Power Allocation Console** (SCM / NAV toggle) dynamically updating shield pips, weapon capacitor recharge & sustained DPS, mobility curves, cooling load, and approximate EM / IR signatures, alongside full flight specs, armor health / damage reduction / deflection / resistances, and vital hull part HP.
 - **Diff Shopping List & Buying Routes**: Automatically diffs your custom build against stock (plus manual additions), plans shortest-distance or lowest-price multi-stop shopping routes, pushes them straight to the Overlay, and checks items off automatically as you purchase in-game.
@@ -69,7 +70,7 @@
 
 ### 4. Multi-Stop / Loop Trade & Mining Helper
 - **Trade Route Planner**: Plans single-leg and 2–5 stop optimal or automatic loop runs tailored to your ship SCU and budget, with bilingual multi-word search, *This system only*, *Safe zones only*, and *Auto-load only* filters, plus a crew payout split calculator.
-- **Mining Laser Solver**: Interactive fracture-power curves, optimal laser / module / gadget solver, and minimum-power overload alerts for the Prospector, Drake Golem, and MOLE (solo / duo / full crew).
+- **Mining Laser Solver** supports 13 S1 and S2 ship lasers. Enter the power bonus shown in game or import material qualities from the Fabricator Simulator for an estimate. On a MOLE, set each laser separately to see how it affects the fracture curve and minimum-power overload warnings.
 - **Mining Reference**: Real-time RS signature decoder, location & rock-type ore distribution tables, and refinery yield / method comparisons.
 
 ### 5. Contracts, Reputation & Live Mission Tracker
@@ -139,7 +140,8 @@
 | Item stats, blueprints, contracts, rep, loot, mining & place names | *Star Citizen* client data | Authoritative reference; presence in client files does not guarantee live availability |
 | Commodity prices, stock, shops & orbital distances | [UEX](https://uexcorp.space) community reports | Synced daily with manual refresh; for planning reference |
 | Community Chinese Dictionary | Built-in baseline / [StarCitizenToolBox/LocalizationData](https://github.com/StarCitizenToolBox/LocalizationData) | Built-in, GitHub, and CN Mirror modes |
-| Vehicle specs, hardpoints & imagery | Star Citizen Wiki API & public RSI profiles | Fetched on demand and cached locally |
+| Ship hardpoints and pilot-controlled weapons | Bundled LIVE 5.0.205.51942 data | The Wiki supplies missing hardpoint trees |
+| Vehicle specs and imagery | Star Citizen Wiki API and public RSI profiles | Fetched on demand and cached locally |
 | Personal stats & flight journals | Local `Game.log` | Derived locally during gameplay, not fetched from CIG servers |
 
 ---
