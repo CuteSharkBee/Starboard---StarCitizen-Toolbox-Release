@@ -6,7 +6,7 @@
 
 **All-in-One Desktop Companion Terminal & In-Game Overlay for *Star Citizen***
 
-[![Version](https://img.shields.io/badge/Version-261226.3.8%20BETA-4cc2ff?style=flat-square)](https://github.com/CuteSharkBee/Starboard---StarCitizen-Toolbox-Release/releases/latest)
+[![Version](https://img.shields.io/badge/Version-261227.3.9%20BETA-4cc2ff?style=flat-square)](https://github.com/CuteSharkBee/Starboard---StarCitizen-Toolbox-Release/releases/latest)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20x64-0284c7?style=flat-square)](#installation--lossless-upgrade)
 [![Safety](https://img.shields.io/badge/Game.log-Strict%20Read--Only-3dd68c?style=flat-square)](#security--privacy)
 [![QQ Group](https://img.shields.io/badge/QQ%20Group-2152083287-8b7dff?style=flat-square)](#feedback--community)
@@ -17,7 +17,7 @@
 
 > **Starboard**: In maritime and spacefaring tradition, the right-hand side of a vessel when facing forward is called *Starboard* (from Old English *stēorbord*). Under navigation light conventions, the starboard light is green, symbolizing clear passage and safe waters. May your flights be smooth and your quantum jumps safe. See you in the 'verse!
 
-**Starboard** (**Ver. 261226.3.8 BETA**) can run on a second monitor or float as a translucent, always-on-top overlay directly over your game. It reads your local `Game.log` in strict read-only mode and combines live location intel & an In-Transit Flight Dashboard, live telemetry & the **Starboard Bridge** LAN touch console, multi-channel isolation, Wikelo Emporium catalog, Executive Hangar & CZ/PAF/OLP timers with online sync, a Ship Loadout Workbench, Blueprint Fabricator Simulator, Mining Laser Solver, multi-stop/loop trade routing, contract enemy spawn pools & live mission tracking, pilot profiles, and flight journals in one streamlined desktop app.
+**Starboard** (**Ver. 261227.3.9 BETA**) can run on a second monitor or float as a translucent, always-on-top overlay directly over your game. It reads your local `Game.log` in strict read-only mode and combines live location intel & an In-Transit Flight Dashboard, live telemetry & the **Starboard Bridge** LAN touch console, multi-channel isolation, Wikelo Emporium catalog, Executive Hangar & CZ/PAF/OLP timers with online sync, a Ship Loadout Workbench, Blueprint Fabricator Simulator, Mining Laser Solver, multi-stop/loop trade routing, contract enemy spawn pools & live mission tracking, pilot profiles, and flight journals in one streamlined desktop app.
 
 ---
 
@@ -29,7 +29,7 @@
 | **Custom overlay** | In Settings → Overlay, save three layouts. Use Compact, Sidebar, Tiles or Free placement. In Free placement, move and resize widgets directly on your primary display. Press Esc to discard edits. Lock to let clicks pass through. High-resolution displays and many live widgets can increase GPU usage. |
 | **Quick Access** | Enable in Settings → General. Press `Alt+Q` to switch between Control Center and Starboard without moving the main window. Combine the current panel with three instruments and ship controls. Swap sides, press `Ctrl+K` to search or `Esc` to return. Each module remembers the position, size and opacity of its pinned card. If opening Quick Access is slow, switch the renderer in Settings → General and restart Starboard. |
 | **Click-through** | Enable separately under Settings → General. `Ctrl+Shift+L` toggles click-through while the overlay is visible. Both shortcuts can be changed. If they fail in game, try Game shortcut compatibility and check Last response. |
-| **Live telemetry & Starboard Bridge** | The telemetry tab and LAN Bridge show a top-down ship hologram with real-time shield levels. The overlay uses compact shield bars and follows the app theme. Pair a phone or tablet via QR or PIN on a trusted network. |
+| **Live telemetry & Starboard Bridge** | The telemetry tab and LAN Bridge show a top-down ship hologram with real-time shield levels. The overlay uses compact shield bars and follows the app theme. Pair a phone or tablet via QR or PIN on a trusted network. On PCs with multiple network adapters, you can choose which address appears in the QR code or enter a local address manually. |
 | **Wikelo Emporium & Activity Timers** | Complete 76-entry Wikelo exchange catalog with ship detail links; Pyro Executive Hangar 5-light cycle & 16 CZ / PAF / OLP keycard printer timers with dual-source Xyxyll / CZTimers sync & offset calibration. The hangar timer, hangar alerts and print alerts have separate switches. Alerts use Windows notifications when the overlay is hidden. |
 | **Ship Loadout Workbench** | Swap weapons, missiles, components & flight blades; SCM / NAV power allocation console, flight & armor specs, `SB1:` share codes, diff shopping list & multi-stop buying routes |
 | **Blueprint Fabricator Simulator** | Blueprint slots, minimum material quality floors, quantization tiers & stat modifier curves; batch material totals with direct links to ore spots & reward contracts |
